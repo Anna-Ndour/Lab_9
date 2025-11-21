@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fetch Practice</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        button { padding: 10px 20px; margin: 10px 0; cursor: pointer; }
+        .user-card { border: 1px solid #ddd; padding: 15px; margin: 10px 0; }
+        .error { color: red; }
+        .loading { color: blue; }
+    </style>
+</head>
+<body>
+    <h1>Fetch API Practice</h1>
+
+    <!-- Task 2.1 -->
+    <h2>Task 2.1: Load Single Post</h2>
+    <button id="loadPostBtn">Load Post</button>
+    <div id="postContainer"></div>
+
+    <!-- Task 2.2 -->
+    <h2>Task 2.2: Load User List</h2>
+    <button id="loadUsersBtn">Load Users</button>
+    <div id="usersContainer"></div>
+
+    <!-- Task 2.3 -->
+    <h2>Task 2.3: Search Posts</h2>
+    <input 
+        type="number" 
+        id="postIdInput" 
+        placeholder="Enter post ID (1-100)" 
+        min="1" 
+        max="100"
+    >
+    <button id="searchPostBtn">Search</button>
+    <div id="searchResult"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
